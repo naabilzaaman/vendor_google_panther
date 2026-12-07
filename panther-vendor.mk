@@ -741,7 +741,6 @@ PRODUCT_PACKAGES += \
     ConnMO \
     DCMO \
     DMService \
-    DeviceIntelligenceNetworkPrebuiltAstrea \
     DevicePersonalizationAiAiPrebuiltPixel2022 \
     DiagMon \
     EuiccGoogle \
@@ -750,7 +749,6 @@ PRODUCT_PACKAGES += \
     HotwordEnrollmentXGoogleFUSIONPro \
     OemDmTrigger \
     PixelCameraServices \
-    SettingsIntelligenceGooglePrebuilt \
     TetheringEntitlement \
     WfcActivation \
     OemRilHookService \
