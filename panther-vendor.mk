@@ -749,7 +749,6 @@ PRODUCT_PACKAGES += \
     HotwordEnrollmentXGoogleFUSIONPro \
     OemDmTrigger \
     PixelCameraServices \
-    TetheringEntitlement \
     WfcActivation \
     OemRilHookService \
     PersistentBackgroundCameraServices \
@@ -2663,7 +2662,6 @@ PRODUCT_PACKAGES += \
     com.google.edgetpu.tachyon-ndk \
     com.google.edgetpu_vendor_service-V2-ndk_vendor \
     com.google.hardware.biometrics.fingerprint.fingerprint-ext-V1-ndk \
-    com.google.hardware.pixel.display-V23-ndk \
     com.google.input-V2-ndk \
     com.google.input-V8-ndk \
     fake_gxp_telemetry_reader \
